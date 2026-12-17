@@ -1,12 +1,12 @@
 {
-  "version": "0.9.32",
+  "version": "0.9.33",
   "date": "2026-12-17",
   "notes": [
-    "Inventario: los productos que vienen en caja (tama\u00f1o \u00ab120 ml x 3\u00bb, p. ej. tintes DOC Color) muestran tambi\u00e9n las cajas: 10 botes = \u00ab3 cajas + 1\u00bb. El stock se sigue contando en botes.",
-    "Nuevo bot\u00f3n \u00ab\u2212 Caja entera gastada (3 botes)\u00bb en la ficha del producto, y al apuntar Recibido o Gastado puedes elegir Botes o Cajas (1 caja = 3 botes).",
-    "Las entradas de mercanc\u00eda del 13 oct y del 8 dic ahora salen como \u00abRecibido\u00bb en el historial de movimientos (antes sal\u00edan sin tipo)."
+    "Finanzas \u2192 nuevo cuadro \u00abAut\u00f3nomos: lo que les debemos\u00bb (Leo, Nataliia): lo que les debemos y, al pulsar su nombre, los servicios sin pagar (d\u00eda, cliente, servicio, cobrado, sin IVA, su parte).",
+    "Su parte ahora se calcula sobre el precio sin IVA: precio \u00f7 1,21 \u00d7 50 % (14 dic: 247 \u20ac \u2192 102,07 \u20ac). Antes se restaba un 21 % y sal\u00eda un poco menos.",
+    "\u00abLe hemos pagado\u00bb: importe, fecha, Transferencia / Bizum / Efectivo y banco. Si te env\u00eda su factura, marca \u00abMe ha enviado su factura\u00bb y elige el PDF o la foto: se guarda en Google Drive junto al pago. Si no, el pago se apunta igual. Tambi\u00e9n puedes adjuntarla m\u00e1s tarde desde \u00abPagos hechos\u00bb."
   ],
-  "file": "grvn-staff-0.9.32.grvnupdate",
-  "sha256": "c7317d472b4441db40e3b516e361c1eb37bd56248386a8052cb02ca88ea5ff4b",
-  "signature": "tfc9fAv+asgLnEbz/5BI+BlhHyOYWm4cn/F1+yoWMmBiraZ5PpH14oBtALsWjeTRVaZiJQAmszRh7Ed4gv6VCw=="
+  "file": "grvn-staff-0.9.33.grvnupdate",
+  "sha256": "9700624702ad01d9a41fcdc7461c4dfe0c56fe7c0087842466316620ec514d8d",
+  "signature": "HvdmDV5phOJ2zx1yeaZ2rUXe6XhnlqNTqEZaVgrSaC2gJs7GwEPn1Ym4Dex9nUyALQz8e3x6rImXF7HhHV6kBw=="
 }
