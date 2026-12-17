@@ -1,12 +1,10 @@
 {
-  "version": "0.9.34",
+  "version": "0.9.35",
   "date": "2026-12-17",
   "notes": [
-    "Ticket: cuando Leo hace un servicio, el cliente ve \u00abTe atendi\u00f3: Lucas\u00bb (tambi\u00e9n en \u00abTu pr\u00f3xima cita\u2026 con Lucas\u00bb y en los WhatsApp). Su 50 % se sigue contando para Leo en Finanzas \u2192 Aut\u00f3nomos.",
-    "Ajustes \u2192 Equipo \u2192 (persona) \u2192 \u00abPara los clientes aparece como\u00bb: elige el nombre que ven los clientes. Leo ya est\u00e1 puesto como Lucas.",
-    "\u00abLe hemos pagado\u00bb ahora muestra cada d\u00eda que le debemos con su importe: marca los d\u00edas que le pagas (p. ej. martes y mi\u00e9rcoles) y el importe se suma solo. Efectivo viene marcado por defecto y sale de la caja, no del BBVA."
+    "Las citas nuevas de Leo ya no salen como \u00abpropio\u00bb: llevan el bot\u00f3n Cobrar como las de Lucas (Leo cobra el 50 % de los clientes del sal\u00f3n). Quien alquila espacio (Patricia, Marjory, Nataliia) sigue saliendo como \u00abpropio\u00bb."
   ],
-  "file": "grvn-staff-0.9.34.grvnupdate",
-  "sha256": "aca1de7988e0326b9e4d84dd20edd04d125219fc7f45dda023d100c111627d1d",
-  "signature": "z1Kb1P/uLqfLcd0KCAHaTuanGAorkFTXQ9VnDJqkC31EsIUf2X3pDmNrDYf7PVCdvGIanwXU8ReXyd/PiEgTDA=="
+  "file": "grvn-staff-0.9.35.grvnupdate",
+  "sha256": "caff478ab6789dc962bbe1387bd11078ded6647d3d8f31d332c3bbb443752ca2",
+  "signature": "s8NQ4hFD6D+T2p/xMdWL4P8PEH9O+zg+nwFGKsRgDUcqbyzxBxvO1+GKGzMGkUjBjMb4ggRx4emFFefcTysLCQ=="
 }
