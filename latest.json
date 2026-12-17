@@ -1,12 +1,12 @@
 {
-  "version": "0.9.33",
+  "version": "0.9.34",
   "date": "2026-12-17",
   "notes": [
-    "Finanzas \u2192 nuevo cuadro \u00abAut\u00f3nomos: lo que les debemos\u00bb (Leo, Nataliia): lo que les debemos y, al pulsar su nombre, los servicios sin pagar (d\u00eda, cliente, servicio, cobrado, sin IVA, su parte).",
-    "Su parte ahora se calcula sobre el precio sin IVA: precio \u00f7 1,21 \u00d7 50 % (14 dic: 247 \u20ac \u2192 102,07 \u20ac). Antes se restaba un 21 % y sal\u00eda un poco menos.",
-    "\u00abLe hemos pagado\u00bb: importe, fecha, Transferencia / Bizum / Efectivo y banco. Si te env\u00eda su factura, marca \u00abMe ha enviado su factura\u00bb y elige el PDF o la foto: se guarda en Google Drive junto al pago. Si no, el pago se apunta igual. Tambi\u00e9n puedes adjuntarla m\u00e1s tarde desde \u00abPagos hechos\u00bb."
+    "Ticket: cuando Leo hace un servicio, el cliente ve \u00abTe atendi\u00f3: Lucas\u00bb (tambi\u00e9n en \u00abTu pr\u00f3xima cita\u2026 con Lucas\u00bb y en los WhatsApp). Su 50 % se sigue contando para Leo en Finanzas \u2192 Aut\u00f3nomos.",
+    "Ajustes \u2192 Equipo \u2192 (persona) \u2192 \u00abPara los clientes aparece como\u00bb: elige el nombre que ven los clientes. Leo ya est\u00e1 puesto como Lucas.",
+    "\u00abLe hemos pagado\u00bb ahora muestra cada d\u00eda que le debemos con su importe: marca los d\u00edas que le pagas (p. ej. martes y mi\u00e9rcoles) y el importe se suma solo. Efectivo viene marcado por defecto y sale de la caja, no del BBVA."
   ],
-  "file": "grvn-staff-0.9.33.grvnupdate",
-  "sha256": "9700624702ad01d9a41fcdc7461c4dfe0c56fe7c0087842466316620ec514d8d",
-  "signature": "HvdmDV5phOJ2zx1yeaZ2rUXe6XhnlqNTqEZaVgrSaC2gJs7GwEPn1Ym4Dex9nUyALQz8e3x6rImXF7HhHV6kBw=="
+  "file": "grvn-staff-0.9.34.grvnupdate",
+  "sha256": "aca1de7988e0326b9e4d84dd20edd04d125219fc7f45dda023d100c111627d1d",
+  "signature": "z1Kb1P/uLqfLcd0KCAHaTuanGAorkFTXQ9VnDJqkC31EsIUf2X3pDmNrDYf7PVCdvGIanwXU8ReXyd/PiEgTDA=="
 }
