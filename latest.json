@@ -1,10 +1,12 @@
 {
-  "version": "0.9.31",
+  "version": "0.9.32",
   "date": "2026-12-17",
   "notes": [
-    "Prefijo del tel\u00e9fono con buscador: al crear o editar un cliente, pulsa el prefijo (\ud83c\uddea\ud83c\uddf8 +34 \u25be) y escribe n\u00fameros (\u00ab3\u00bb muestra +30, +31, +34, +351\u2026) o el nombre del pa\u00eds en espa\u00f1ol, ingl\u00e9s o portugu\u00e9s (\u00abBrasil\u00bb, \u00abBrazil\u00bb, \u00abArgentina\u00bb, \u00abAlemanha\u00bb\u2026). Las tildes dan igual. Flechas + Enter para elegir, Esc para cerrar."
+    "Inventario: los productos que vienen en caja (tama\u00f1o \u00ab120 ml x 3\u00bb, p. ej. tintes DOC Color) muestran tambi\u00e9n las cajas: 10 botes = \u00ab3 cajas + 1\u00bb. El stock se sigue contando en botes.",
+    "Nuevo bot\u00f3n \u00ab\u2212 Caja entera gastada (3 botes)\u00bb en la ficha del producto, y al apuntar Recibido o Gastado puedes elegir Botes o Cajas (1 caja = 3 botes).",
+    "Las entradas de mercanc\u00eda del 13 oct y del 8 dic ahora salen como \u00abRecibido\u00bb en el historial de movimientos (antes sal\u00edan sin tipo)."
   ],
-  "file": "grvn-staff-0.9.31.grvnupdate",
-  "sha256": "40f29d2a1d3ddc2becd748ef3d0643e7614382501ffa4a43dbbe5389fa4af42c",
-  "signature": "Q3RKRY1dO/12Fch2cfj9r+5/lWy0BeSj6exOevJQzvfJu2frFikuD66/dBs8S55W7s3BVWApDLAXFB1BVujUBg=="
+  "file": "grvn-staff-0.9.32.grvnupdate",
+  "sha256": "c7317d472b4441db40e3b516e361c1eb37bd56248386a8052cb02ca88ea5ff4b",
+  "signature": "tfc9fAv+asgLnEbz/5BI+BlhHyOYWm4cn/F1+yoWMmBiraZ5PpH14oBtALsWjeTRVaZiJQAmszRh7Ed4gv6VCw=="
 }
