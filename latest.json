@@ -1,12 +1,12 @@
 {
-  "version": "0.9.37",
+  "version": "0.9.38",
   "date": "2026-12-21",
   "notes": [
-    "Finanzas \u2192 \u00abFactura de proveedor\u00bb: elige el PDF o una foto (o arr\u00e1strala) y el programa rellena proveedor, NIF, n\u00famero, fecha, base, IVA y total. T\u00fa lo revisas y guardas.",
-    "Pagos divididos: usa las fechas e importes de los giros que vienen en la factura (30, 60 y 90 d\u00edas). Cada pago solo baja el saldo BBVA cuando lo marcas como \u00abPagado\u00bb.",
-    "Las facturas de proveedores de productos van solas a \u00abProductos / stock\u00bb, y el programa avisa si la factura ya estaba guardada."
+    "Facturas de proveedor: tras elegir un PDF o una foto, revisa el proveedor, el total, los pagos y los datos pendientes en un solo resumen.",
+    "Abre los datos, los pagos o los costes de inventario solo cuando necesites revisarlos o editarlos.",
+    "Revisa el coste sin IVA por unidad de las l\u00edneas de producto y elige los costes que quieres aplicar al guardar la factura."
   ],
-  "file": "grvn-staff-0.9.37.grvnupdate",
-  "sha256": "b980a7ace64b5f24b5e18aa3d06eecd3f9bffd9855d21bf405fd6b55c624e958",
-  "signature": "nE33CnsNw0iEgEke5rXhZ4ZiHM5fWuWLGYUoh+yOWK5hvAiE/noDb7riUdbdmRiAlIDri75YUGHd6XVe8wbvAg=="
+  "file": "grvn-staff-0.9.38.grvnupdate",
+  "sha256": "1534dfaf910a9e4635b0e69bba2522143988d6be0f5a0ed611332819bd266734",
+  "signature": "vYPImOrdTftsp3xRP/UzHGfRPgtnTu2m/93yU8qO/Ioli9CIcs+ftFVFPO7Ph4is9dvWZIynsl6i+qS+KHrBAA=="
 }
