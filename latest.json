@@ -1,12 +1,12 @@
 {
-  "version": "0.9.38",
+  "version": "0.9.39",
   "date": "2026-12-21",
   "notes": [
-    "Facturas de proveedor: tras elegir un PDF o una foto, revisa el proveedor, el total, los pagos y los datos pendientes en un solo resumen.",
-    "Abre los datos, los pagos o los costes de inventario solo cuando necesites revisarlos o editarlos.",
-    "Revisa el coste sin IVA por unidad de las l\u00edneas de producto y elige los costes que quieres aplicar al guardar la factura."
+    "Inicio: la agenda separa las citas en el sal\u00f3n, por llegar y terminadas.",
+    "Cobra desde una cita reservada o desde una cita en el sal\u00f3n y reserva la pr\u00f3xima visita desde el resumen del cobro.",
+    "Inicio avisa de los pagos vencidos y pr\u00f3ximos. En Finanzas, el calendario muestra los vencimientos y las cuotas pendientes por fecha."
   ],
-  "file": "grvn-staff-0.9.38.grvnupdate",
-  "sha256": "1534dfaf910a9e4635b0e69bba2522143988d6be0f5a0ed611332819bd266734",
-  "signature": "vYPImOrdTftsp3xRP/UzHGfRPgtnTu2m/93yU8qO/Ioli9CIcs+ftFVFPO7Ph4is9dvWZIynsl6i+qS+KHrBAA=="
+  "file": "grvn-staff-0.9.39.grvnupdate",
+  "sha256": "315b948275ebfbdb705d53dc0aee11e0fa9a17518b1897c38b11f5d0576c114c",
+  "signature": "KgHScCzGCe0RZBQTyyDbFwNkND7Cb/SnnfyvSP2waXBbzcD/UiQJFO/ZQltXBa7ba4PjU7j25Uc5d0o8vJV5Cg=="
 }
