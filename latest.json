@@ -1,12 +1,12 @@
 {
-  "version": "0.9.39",
+  "version": "0.9.40",
   "date": "2026-12-21",
   "notes": [
-    "Inicio: la agenda separa las citas en el sal\u00f3n, por llegar y terminadas.",
-    "Cobra desde una cita reservada o desde una cita en el sal\u00f3n y reserva la pr\u00f3xima visita desde el resumen del cobro.",
-    "Inicio avisa de los pagos vencidos y pr\u00f3ximos. En Finanzas, el calendario muestra los vencimientos y las cuotas pendientes por fecha."
+    "Hoy: texto m\u00e1s legible, foco de teclado visible y cabecera m\u00e1s compacta. Puedes deshacer una llegada desde el aviso o el men\u00fa de la cita.",
+    "La barra superior mantiene el buscador y Cobrar visibles al desplazarte.",
+    "El men\u00fa de perfil re\u00fane Cambiar de usuario, Idioma y Mi perfil y PIN. La sincronizaci\u00f3n y la sesi\u00f3n del negocio est\u00e1n en Ajustes \u2192 Conexiones."
   ],
-  "file": "grvn-staff-0.9.39.grvnupdate",
-  "sha256": "315b948275ebfbdb705d53dc0aee11e0fa9a17518b1897c38b11f5d0576c114c",
-  "signature": "KgHScCzGCe0RZBQTyyDbFwNkND7Cb/SnnfyvSP2waXBbzcD/UiQJFO/ZQltXBa7ba4PjU7j25Uc5d0o8vJV5Cg=="
+  "file": "grvn-staff-0.9.40.grvnupdate",
+  "sha256": "9e93493a5e77a37f81bf6dcb3980261efea8310bf6b065aadd51fe8e63900cf0",
+  "signature": "p3TOdVT80UuF17U0Pek9bJ44UcmorFmDJfwY01JElw5yrmrxfbVQiGrub+sSLmJ3ZoDFicKpQaZgikxR/Se1Aw=="
 }
