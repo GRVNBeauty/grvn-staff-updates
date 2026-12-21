@@ -1,10 +1,12 @@
 {
-  "version": "0.9.36",
-  "date": "2026-12-17",
+  "version": "0.9.37",
+  "date": "2026-12-21",
   "notes": [
-    "El programa sigue siempre la hora de Madrid (la del sal\u00f3n), aunque el Mac est\u00e9 en otro pa\u00eds: la l\u00ednea roja de \u00abahora\u00bb en la agenda, el d\u00eda de \u00abHoy\u00bb, los saludos y la hora de los tickets y movimientos."
+    "Finanzas \u2192 \u00abFactura de proveedor\u00bb: elige el PDF o una foto (o arr\u00e1strala) y el programa rellena proveedor, NIF, n\u00famero, fecha, base, IVA y total. T\u00fa lo revisas y guardas.",
+    "Pagos divididos: usa las fechas e importes de los giros que vienen en la factura (30, 60 y 90 d\u00edas). Cada pago solo baja el saldo BBVA cuando lo marcas como \u00abPagado\u00bb.",
+    "Las facturas de proveedores de productos van solas a \u00abProductos / stock\u00bb, y el programa avisa si la factura ya estaba guardada."
   ],
-  "file": "grvn-staff-0.9.36.grvnupdate",
-  "sha256": "a8c4252846017a77850e8d32fde44c269f95a5175e0286bb271b83188e462cb0",
-  "signature": "kYc7uQddXtI41lcjv45k4pE+TyV2lATDRxb0znuSlngEiOlsUut3mKy+wRait5TA3arqnfAMn5W+d0QA0MKtDQ=="
+  "file": "grvn-staff-0.9.37.grvnupdate",
+  "sha256": "b980a7ace64b5f24b5e18aa3d06eecd3f9bffd9855d21bf405fd6b55c624e958",
+  "signature": "nE33CnsNw0iEgEke5rXhZ4ZiHM5fWuWLGYUoh+yOWK5hvAiE/noDb7riUdbdmRiAlIDri75YUGHd6XVe8wbvAg=="
 }
