@@ -1,12 +1,13 @@
 {
-  "version": "0.9.41",
-  "date": "2026-12-21",
+  "version": "0.9.42",
+  "date": "2026-12-22",
   "notes": [
-    "Finanzas re\u00fane el saldo BBVA estimado, el efectivo en caja y los importes pendientes de pago a aut\u00f3nomos.",
-    "Consulta ingresos y gastos por periodo y selecciona un tramo del gr\u00e1fico para filtrar la lista de movimientos.",
-    "Los informes de ventas y gastos permiten consultar el detalle de los importes. El calendario de pagos sigue disponible en Finanzas."
+    "Cobrar admite citas abiertas del profesional aunque se guardaran como clientes propios. El reparto se calcula sobre los servicios sin IVA.",
+    "Los pagos por servicios conservan la forma de pago y se registran en Movimientos.",
+    "Finanzas muestra los movimientos a todo el ancho y permite ampliar el gr\u00e1fico y el calendario de pagos.",
+    "Inventario facilita la b\u00fasqueda de productos, los pedidos por proveedor y la consulta de costes con permiso."
   ],
-  "file": "grvn-staff-0.9.41.grvnupdate",
-  "sha256": "732c8cd5700fb8ac9903ff5cbb54becf9cfd014f2733fcd3b27dac8f0fcaf39f",
-  "signature": "QRDhodedCOJSGwpcx7rt6t7TFvh/+HBfWFIFwrsMLfgdSrZVzuSLtZzaZX7+qnzbVW1M62sEEPWAJ3Bcd8RZDw=="
+  "file": "grvn-staff-0.9.42.grvnupdate",
+  "sha256": "e8cfc7132b69029747b673cc9e7a138325f52d3ca15ecc3d376ca0db717162e7",
+  "signature": "FodbZJOp1NLHWVKzPRkbnsuVwsB0ck2vBUXzCqKW8l9fYY1+qo9a46tBxFJSRyH3/ryduSXKsZegto6NSxWABw=="
 }
