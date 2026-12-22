@@ -1,13 +1,12 @@
 {
-  "version": "0.9.42",
+  "version": "0.9.43",
   "date": "2026-12-22",
   "notes": [
-    "Cobrar admite citas abiertas del profesional aunque se guardaran como clientes propios. El reparto se calcula sobre los servicios sin IVA.",
-    "Los pagos por servicios conservan la forma de pago y se registran en Movimientos.",
-    "Finanzas muestra los movimientos a todo el ancho y permite ampliar el gr\u00e1fico y el calendario de pagos.",
-    "Inventario facilita la b\u00fasqueda de productos, los pedidos por proveedor y la consulta de costes con permiso."
+    "Inventario incorpora albaranes: revisa las coincidencias y confirma las cantidades recibidas antes de actualizar el stock.",
+    "Consulta los costes unitarios registrados por entrega desde la ficha del producto.",
+    "La columna Estado destaca los productos agotados y mantiene el filtro Por pedir."
   ],
-  "file": "grvn-staff-0.9.42.grvnupdate",
-  "sha256": "e8cfc7132b69029747b673cc9e7a138325f52d3ca15ecc3d376ca0db717162e7",
-  "signature": "FodbZJOp1NLHWVKzPRkbnsuVwsB0ck2vBUXzCqKW8l9fYY1+qo9a46tBxFJSRyH3/ryduSXKsZegto6NSxWABw=="
+  "file": "grvn-staff-0.9.43.grvnupdate",
+  "sha256": "78073b0afced65a49c6b9f41719455b03ef7f318454544039dd7a1505aebe227",
+  "signature": "ZDT6mtTjD10eq8rE1Qmh1ICg9C8e7dlusUvm++n9ymbwlAcbvgNRXyA8WHaHluy4Tc+2YR855vNV0L9kKqTpCA=="
 }
