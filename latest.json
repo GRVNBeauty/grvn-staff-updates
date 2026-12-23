@@ -1,12 +1,11 @@
 {
-  "version": "0.9.45",
+  "version": "0.9.46",
   "date": "2026-12-23",
   "notes": [
-    "Por pedir organiza la reposici\u00f3n por proveedor, con cantidades editables y un total estimado.",
-    "En Cobrar, Productos utilizados guarda cantidades y coste de producto con cada servicio.",
-    "Revisa y edita sugerencias de productos a partir de visitas anteriores y notas."
+    "En Finanzas, importa un extracto CSV de BBVA y revisa las coincidencias con pagos de proveedores.",
+    "Confirma cada v\u00ednculo desde el extracto y cons\u00faltalo en el movimiento correspondiente."
   ],
-  "file": "grvn-staff-0.9.45.grvnupdate",
-  "sha256": "2349e3cbcb7875e05624210f0bf9f2f688dba0af312f3a8d51f7dd94102c7fde",
-  "signature": "ImZD1mwD345Sp8xAYvKErpjvBXPbXf/oL98EUT8sYKbd5goHVTbml4mUQosOEykGijWSfCKGk1eEdBsksN2ZCQ=="
+  "file": "grvn-staff-0.9.46.grvnupdate",
+  "sha256": "f8c710e0d3e2e356114432b12b1194952d74c457a126d1359911f91799c074ee",
+  "signature": "dwVZUcWAhe2f//DEwCDiyHpH0UN7CQu94xlpFOqwaSYWL4Om+vqit1+30yGOPPp97pD6gavztTtqqbF76kAgCw=="
 }
