@@ -1,12 +1,12 @@
 {
-  "version": "0.9.44",
-  "date": "2026-12-22",
+  "version": "0.9.45",
+  "date": "2026-12-23",
   "notes": [
-    "El albar\u00e1n compara el coste unitario con el \u00faltimo precio registrado del mismo proveedor.",
-    "La ficha del producto muestra las entregas recibidas, sus cantidades y sus costes.",
-    "Inventario muestra el margen bruto estimado y el valor estimado del stock con los costes registrados."
+    "Por pedir organiza la reposici\u00f3n por proveedor, con cantidades editables y un total estimado.",
+    "En Cobrar, Productos utilizados guarda cantidades y coste de producto con cada servicio.",
+    "Revisa y edita sugerencias de productos a partir de visitas anteriores y notas."
   ],
-  "file": "grvn-staff-0.9.44.grvnupdate",
-  "sha256": "1f3dfe1cd88bf9c9ecd4a7cc51cf8ebd792be1f153c3269936be219d8287ceff",
-  "signature": "vUm1T/arTM+fbQ4LokaI/ll7WWQGgqHdM7jb+2Yykz9zS57B0jDWu00rWh2q+yNPc/HBIWq46FgW7FrK4rfuCQ=="
+  "file": "grvn-staff-0.9.45.grvnupdate",
+  "sha256": "2349e3cbcb7875e05624210f0bf9f2f688dba0af312f3a8d51f7dd94102c7fde",
+  "signature": "ImZD1mwD345Sp8xAYvKErpjvBXPbXf/oL98EUT8sYKbd5goHVTbml4mUQosOEykGijWSfCKGk1eEdBsksN2ZCQ=="
 }
